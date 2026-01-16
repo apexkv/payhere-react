@@ -1,0 +1,40 @@
+{
+	"name": "payhere-react",
+	"version": "1.0.0",
+	"description": "Unofficial React SDK for PayHere payment gateway",
+	"author": "Kavindu Harshitha (apexkv)",
+	"license": "GPL-3.0",
+	"type": "module",
+	"main": "dist/index.js",
+	"types": "dist/index.d.ts",
+	"files": [
+		"dist",
+		"README.md",
+		"LICENSE"
+	],
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/apexkv/payhere-react"
+	},
+	"keywords": [
+		"payhere",
+		"react",
+		"reactjs",
+		"payments",
+		"sdk",
+		"sri-lanka"
+	],
+	"scripts": {
+		"build": "tsup src/index.ts --format esm --dts",
+		"prepublishOnly": "npm run build"
+	},
+	"peerDependencies": {
+		"react": ">=18"
+	},
+	"devDependencies": {
+		"@types/react": "^19.2.8",
+		"@types/react-dom": "^19.2.3",
+		"tsup": "^8.5.1",
+		"typescript": "^5.9.3"
+	}
+}
